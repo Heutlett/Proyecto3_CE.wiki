@@ -1,1 +1,5 @@
-x
+El OIJ le ha solicitado a su equipo de trabajo, el diseño y la implementación de un REST API que les permita modelar grafos para el análisis criminológico de casos. El OIJ busca utilizar este API como la capa fundamental de sus sistemas. A este punto, su equipo no tiene idea de lo que es un REST API ni cómo implementarlo. Sin embargo, uno de los miembros del equipo conocido como El Profesor, compartió un enlace muy relevante:  
+
+● www.google.com    
+
+Usted como líder del equipo, ha decidido que la única alternativa es investigar sobre REST, HTTP y Servidores de aplicaciones en Java. Además al ser un tema nuevo, deberá buscar buenas prácticas y patrones para la implementación del API. El OIJ es sumamente quisquilloso con las decisiones de diseño que el equipo contratado tome. El API utiliza el formato JSON para el intercambio de información. Todos los errores del API deben contener el código de operación 500 en el HTTP Header Response Code. 
